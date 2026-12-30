@@ -1,0 +1,79 @@
+{
+  "grid": 512,
+  "minimum": 0.99,
+  "shifted_control_iou": 0.569515,
+  "shifted_control_rejected_at_0_99": true,
+  "measurements": [
+    {
+      "file": "source.glb",
+      "triangles": 306618,
+      "area": 2.226697,
+      "area_change_pct": 0.0,
+      "in_frame": true,
+      "iou": {
+        "front": 1.0,
+        "side": 1.0,
+        "top": 1.0
+      },
+      "worst_view": "front",
+      "passed": true
+    },
+    {
+      "file": "target-10000.glb",
+      "triangles": 13334,
+      "area": 2.180477,
+      "area_change_pct": -2.076,
+      "in_frame": true,
+      "iou": {
+        "front": 0.986449,
+        "side": 0.981817,
+        "top": 0.989054
+      },
+      "worst_view": "side",
+      "passed": false
+    },
+    {
+      "file": "target-4000.glb",
+      "triangles": 4976,
+      "area": 2.125429,
+      "area_change_pct": -4.548,
+      "in_frame": true,
+      "iou": {
+        "front": 0.987691,
+        "side": 0.980145,
+        "top": 0.987548
+      },
+      "worst_view": "side",
+      "passed": false
+    },
+    {
+      "file": "target-1000.glb",
+      "triangles": 1420,
+      "area": 2.022663,
+      "area_change_pct": -9.163,
+      "in_frame": true,
+      "iou": {
+        "front": 0.965661,
+        "side": 0.966922,
+        "top": 0.969466
+      },
+      "worst_view": "front",
+      "passed": false
+    },
+    {
+      "file": "local-10pct.glb",
+      "triangles": 30660,
+      "area": 2.232721,
+      "area_change_pct": 0.271,
+      "in_frame": true,
+      "iou": {
+        "front": 0.998505,
+        "side": 0.998057,
+        "top": 0.998612
+      },
+      "worst_view": "side",
+      "passed": true
+    }
+  ],
+  "recommended": "local-10pct.glb"
+}

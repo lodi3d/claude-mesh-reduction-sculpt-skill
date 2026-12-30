@@ -1,0 +1,44 @@
+{
+  "generation_prompt": "Decorative carved stone bust of a proud ram with broad spiral ribbed horns, curled wool locks, sculpted eyes and narrow muzzle. Head and neck only on an integrated short plinth, bold asymmetric folds and clear silhouette, unpainted limestone sculpture, no floor.",
+  "tasks": [
+    {
+      "task_type": "text_to_model",
+      "model_version": "v3.5-20261108",
+      "status": "success",
+      "create_time": "2026-12-30T19:10:02.921Z",
+      "finish_time": "2026-12-30T19:11:26.011Z",
+      "family": "hd",
+      "texture": false
+    },
+    {
+      "task_type": "remesh_model",
+      "model_version": "P-v4.0-20261209",
+      "status": "success",
+      "create_time": "2026-12-30T19:11:42.088Z",
+      "finish_time": "2026-12-30T19:12:22.662Z",
+      "quad": false,
+      "do_bake": false,
+      "face_limit": 10000
+    },
+    {
+      "task_type": "remesh_model",
+      "model_version": "P-v4.0-20261209",
+      "status": "success",
+      "create_time": "2026-12-30T19:12:25.16Z",
+      "finish_time": "2026-12-30T19:12:45.792Z",
+      "quad": false,
+      "do_bake": false,
+      "face_limit": 4000
+    },
+    {
+      "task_type": "remesh_model",
+      "model_version": "P-v4.0-20261209",
+      "status": "success",
+      "create_time": "2026-12-30T19:12:47.62Z",
+      "finish_time": "2026-12-30T19:13:02.209Z",
+      "quad": false,
+      "do_bake": false,
+      "face_limit": 1000
+    }
+  ]
+}
